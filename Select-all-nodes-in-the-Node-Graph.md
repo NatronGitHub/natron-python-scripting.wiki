@@ -2,6 +2,7 @@
 from NatronGui import *
 import NatronEngine
 
+
 allNodes = app.selectAllNodes(app)
 currentNode = app.getSelectedNodes()
 
