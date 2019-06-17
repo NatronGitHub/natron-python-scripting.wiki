@@ -5,9 +5,11 @@ import NatronEngine
 # all nodes get selected #
 allNodes = app.selectAllNodes(app)
 
-currentNode = app.getSelectedNodes()
+# all nodes are stored in a list called 'currentNodes' #
+currentNodes = app.getSelectedNodes()
 
-for node in currentNode:
+# now we can cycle through all nodes to do whatever we want #
+for node in currentNodes:
 	do your stuff...
 
 ``` 
