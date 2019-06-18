@@ -2,5 +2,5 @@
 
 ***
 
-### Page wiki pour ceux désirant s'initier au script python pour Natron vfx compositor.
+### Page wiki d'initiation au script python pour Natron vfx compositor.
 ### Wiki page for beginners wanting to start doing python scripting for Natron vfx compositor.
