@@ -1,4 +1,4 @@
-You can you PySide widgets to enhance your 'modal dialog'.
+You can use PySide widgets to enhance your 'modal dialog'.
 Here are just a few examples :
 ```
 # dialog window creation #
